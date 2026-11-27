@@ -1,0 +1,27 @@
+{
+  "TaskName": "gesturehero",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "OnlineNeuralFeatures": {
+      "Features": [
+        "ncTX",
+        "spikePower",
+        "STFT 0-8",
+        "STFT 12-16",
+        "STFT 20-31",
+        "STFT 39-125",
+        "STFT 129-250"
+      ],
+      "BinSizeMs": 20
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 3332.1,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 1344,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

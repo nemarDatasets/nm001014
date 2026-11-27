@@ -1,0 +1,34 @@
+{
+  "Name": "Data from: Multi-gesture drag-and-drop decoding in a 2D iBCI control task",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Jacob Gusman",
+    "Tommy Hosman",
+    "Rekha Crawford",
+    "Tyler Singer-Clark",
+    "Anastasia Kapitonava",
+    "Jessica Kelemen",
+    "Nick Hahn",
+    "Jaimie M. Henderson",
+    "Leigh Hochberg",
+    "John Simeral",
+    "Carlos Vargas-Irwin"
+  ],
+  "EthicsApprovals": [
+    "Permissions for this study were granted by the US Food and Drug Administration (FDA, Investigational Device Exemption #G090003) and the Institutional Review Boards (IRBs) of Massachusetts General Hospital (#2009P000505, initially approved 15 May, 2009, includes ceded review for Stanford University and Brown University) and Providence VA Medical Center (#2011-009, initially approved 9 March, 2011). This study was conducted in accordance with the Declaration of Helsinki. (europepmc:PMC11983719 (doi:10.1088/1741-2552/adb180))"
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.98sf7m0v1",
+    "https://doi.org/10.1088/1741-2552/adb180"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.98sf7m0v1",
+      "DOI": "doi:10.5061/dryad.98sf7m0v1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
