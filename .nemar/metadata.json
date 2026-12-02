@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Multi-gesture drag-and-drop decoding in a 2D iBCI control task",
+  "description": "This dataset contains intracortical recordings from participants with an implanted intracortical brain-computer interface (iBCI) performing a 2D cursor control task with multiple gestures for drag-and-drop decoding. It includes two participants and two tasks (draganddrop and gesturehero). It is a signal-identical BIDS conversion of the original Dryad release.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Jacob Gusman": {},
     "Tommy Hosman": {
@@ -34,6 +38,32 @@
       "orcid": "0000-0002-3526-3754"
     }
   },
+  "keywords": [
+    {
+      "term": "intracortical recordings"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "iBCI"
+    },
+    {
+      "term": "gesture decoding"
+    },
+    {
+      "term": "drag-and-drop"
+    },
+    {
+      "term": "cursor control"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.98sf7m0v1",
@@ -56,14 +86,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Multi-gesture drag-and-drop decoding in a 2D iBCI control task",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "4.08 GB (11 files)"
   ],
@@ -75,29 +102,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains intracortical recordings from a participant in an intracortical brain-computer interface (iBCI) clinical trial performing a 2D drag-and-drop control task. The task involved decoding multiple gestures, which were used to control a computer cursor. The data were converted to BIDS iEEG format from the original Dryad release for open sharing.",
-  "keywords": [
-    {
-      "term": "intracortical recording"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "gesture decoding"
-    },
-    {
-      "term": "cursor control"
-    },
-    {
-      "term": "motor cortex"
-    }
-  ],
-  "source_hash": "3aa39e93289eb708be463742a6ff7693281545329d03f2441b8093ba680f07d9"
+  "source_hash": "f78a2e201c9e10b38f1d0ccd2822ecd75cccb7325e4a350d227cc37e4d89a65c"
 }
