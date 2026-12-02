@@ -2,6 +2,11 @@
 
 BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC0-1.0**.
 
+
+## Citation and contact
+
+Jacob Gusman, Tommy Hosman, Rekha Crawford, Tyler Singer-Clark, Anastasia Kapitonava, Jessica Kelemen, Nick Hahn, Jaimie M. Henderson, Leigh Hochberg, John Simeral, Carlos Vargas-Irwin. "Data from: Multi-gesture drag-and-drop decoding in a 2D iBCI control task". https://datadryad.org/dataset/doi:10.5061/dryad.98sf7m0v1. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source & Attribution
 
 - **Source URL:** https://datadryad.org/dataset/doi:10.5061/dryad.98sf7m0v1
@@ -11,3 +16,12 @@ BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC0-1.0**
 ## Ethics Approval
 
 > Permissions for this study were granted by the US Food and Drug Administration (FDA, Investigational Device Exemption #G090003) and the Institutional Review Boards (IRBs) of Massachusetts General Hospital (#2009P000505, initially approved 15 May, 2009, includes ceded review for Stanford University and Brown University) and Providence VA Medical Center (#2011-009, initially approved 9 March, 2011). This study was conducted in accordance with the Declaration of Helsinki. (europepmc:PMC11983719 (doi:10.1088/1741-2552/adb180))
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Permissions for this study were granted by the US Food and Drug Administration (FDA, Investigational Device Exemption #G090003) and the Institutional Review Boards (IRBs) of Massachusetts General Hospital (#2009P000505, initially approved 15 May, 2009, includes ceded review for Stanford University and Brown University) and Providence VA Medical Center (#2011-009, initially approved 9 March, 2011). This study was conducted in accordance with the Declaration of Helsinki. (europepmc:PMC11983719 (doi:10.1088/1741-2552/adb180)).
+
+## At a glance
+
+- 2 participant(s); task(s): draganddrop, gesturehero (conversion is signal-identical; details in Conversion below).

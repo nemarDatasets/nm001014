@@ -3,7 +3,7 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Authors": [
     "Jacob Gusman",
     "Tommy Hosman",
@@ -27,7 +27,7 @@
   "SourceDatasets": [
     {
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.98sf7m0v1",
-      "DOI": "doi:10.5061/dryad.98sf7m0v1"
+      "DOI": "10.5061/dryad.98sf7m0v1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
