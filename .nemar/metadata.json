@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Multi-gesture drag-and-drop decoding in a 2D iBCI control task",
-  "description": "Intracortical brain-computer interface (iBCI) recordings from the left precentral gyrus of two BrainGate2 clinical trial participants. The participants performed sustained hand-gesture attempts and a 2D multi-gesture drag-and-drop cursor control task. Data are 20 ms binned online neural features (threshold crossings, spike-band power, and STFT bands) across 192 Utah-array electrodes, converted to BIDS from the Dryad release.",
+  "description": "Intracortical brain-computer interface (iBCI) neural feature recordings from the left precentral gyrus of two BrainGate2 clinical trial participants. Participants performed sustained hand-gesture attempts of 1, 2, and 4 s and a 2D multi-gesture drag-and-drop cursor control task. The data are 20 ms binned online neural features (threshold crossings, spike-band power, and STFT bands) from 192 Utah-array electrodes, supporting decoding of multiple gestures for cursor control.",
+  "methods_description": "Seven online neural features (ncTX, spikePower, and five STFT bands) were computed in 20 ms bins across 192 Utah-array electrodes, giving 1,344 channels at 50 Hz. The features were stored unchanged as continuous BrainVision files, with trial intervals exported to events files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,13 +52,13 @@
       "term": "Utah array"
     },
     {
-      "term": "hand gesture decoding"
+      "term": "gesture decoding"
+    },
+    {
+      "term": "drag-and-drop cursor control"
     },
     {
       "term": "motor cortex"
-    },
-    {
-      "term": "cursor control"
     },
     {
       "term": "BrainGate2"
@@ -96,11 +97,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Seven online neural features (ncTX, spikePower, and five STFT bands) were computed in 20 ms bins from 192 Utah-array electrodes (1,344 channels at 50 Hz). The binned arrays were written unchanged to continuous BrainVision files, and trial intervals were exported to events files.",
-  "source_hash": "fe80681e203848a502e7b2ed088fbb97409886bc83a6506b9de11bdd7c5d3069"
+  "source_hash": "f8a300d579de4266a88ee95149f8749ea8c122b9c1c4c0e73cbf20755eb129e7"
 }
