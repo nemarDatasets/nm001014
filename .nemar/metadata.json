@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Multi-gesture drag-and-drop decoding in a 2D iBCI control task",
-  "description": "Intracortical brain-computer interface (iBCI) neural feature recordings from the left precentral gyrus of two BrainGate2 clinical trial participants. Participants performed sustained hand-gesture attempts of 1, 2, and 4 s and a 2D multi-gesture drag-and-drop cursor control task. The data are 20 ms binned online neural features (threshold crossings, spike-band power, and STFT bands) from 192 Utah-array electrodes, supporting decoding of multiple gestures for cursor control.",
-  "methods_description": "Seven online neural features (ncTX, spikePower, and five STFT bands) were computed in 20 ms bins across 192 Utah-array electrodes, giving 1,344 channels at 50 Hz. The features were stored unchanged as continuous BrainVision files, with trial intervals exported to events files.",
+  "description": "Intracortical brain-computer interface (iBCI) neural feature recordings from the left precentral gyrus of two BrainGate2 clinical trial participants. Participants performed sustained hand-gesture attempts of 1, 2, and 4 s durations and a 2D multi-gesture drag-and-drop cursor control task. The data are 20 ms binned online neural features (threshold crossings, spike-band power, and STFT bands) from 192 Utah array electrodes, supporting research on multi-gesture decoding for iBCI control.",
+  "methods_description": "Online neural features were computed in 20 ms bins from 192 Utah-array electrodes. The features were ncTX, spike power, and five STFT bands, giving 1,344 channels at 50 Hz. The binned features from the Dryad release were written unchanged to continuous BrainVision files, with trial intervals exported to events files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -55,10 +55,10 @@
       "term": "gesture decoding"
     },
     {
-      "term": "drag-and-drop cursor control"
+      "term": "motor cortex"
     },
     {
-      "term": "motor cortex"
+      "term": "cursor control"
     },
     {
       "term": "BrainGate2"
